@@ -1,106 +1,166 @@
 {
-  "updated_at": "2026-11-30 11:48 JST",
-  "date": "2026-11-30",
-  "total_articles": 5,
+  "updated_at": "2026-12-01 19:01 JST",
+  "date": "2026-12-01",
+  "total_articles": 8,
   "articles": [
     {
       "id": 1,
-      "title_ja": "日銀、2027年のコアインフレ率が3%を超える可能性を指摘",
-      "original_title": "Bank of Japan flags core inflation could exceed 3% in 2027 - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR2JGclVQUFFIWVlOYTFZWHh0c2JPaTFuV3FlcFB5RXZ3T3B0TlQ2dm9jVWlLc0daeXp3RXJhNUVMTVl1WDlYeC1KRGtwa0o4NjNSS1hZaUVQbkZPcGRvamhCbldpWkVCd0ZTV3BLZXpHS2xNUlHSAXtBVV95cUxOSG9Ib05Tam93eTJ0dVgzWEtYVl9vWEpOUDVsYlJyd1ZheHRNRHJSSlFsODVHZGR5NUppMm12NTZ3eFJtM3prMlVuOVRmUDBULWkwa3Z5OEtoUVpsMkVVb01Gb3lOVzJUbFpkLUFXUy1KTzdFRl9tdWtCMHc?oc=5",
+      "title_ja": "東証、取引時間のさらなる延長を検討か。市場活性化へ",
+      "original_title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhHNnI0T1N0SmhVZTBjb3hvTmREMmtxQ3VEa0R2cDJfWC1pdUlCNWJHTUoyWWdFZHM2SEZHWWY2WHpCdENKNWh4MThaZGlIby14ai01c3l3a3VzVjhySHBhNlgzZEZIQW1xZXY4X1lRMmtCYnl4WXBxM3JXWFF4M21nbFlFaHNscWpod24wRXdVbU1pVTh5bXYtdTA3TDVMamxHMkh2WUh3QQ?oc=5",
       "category": "経済・ビジネス",
       "tags": [
-        "日銀",
-        "インフレ",
-        "金融政策"
+        "東証",
+        "株式市場",
+        "JPX"
       ],
       "summary_points": [
-        "日本銀行が2027年に向けてコア消費者物価指数（生鮮食品を除く物価の変動を示す指標）の上昇率が3%を超える可能性があるとの見解を示しました。",
-        "長年続いたデフレ経済からの脱却とインフレ定着に伴い、今後の金融政策の正常化に向けた利上げペースへの影響が注目されています。",
-        "海外市場では、日本の金利上昇が世界の資金フローや為替市場に与える影響について警戒感が高まっています。"
+        "日本取引所グループ（JPX）が、投資家の利便性向上を目的に取引時間の延長を検討しています。",
+        "2024年11月に30分延長されたばかりですが、さらなる延長で欧米市場との重複を増やす狙いがあります。",
+        "システム運用の負荷や証券会社のコスト増といった課題に対し、慎重な議論が進められています。"
       ],
-      "global_perspective": "長年マイナス金利や超金融緩和を続けてきた日本が、いよいよ本格的なインフレ経済へ移行しつつある点に海外の投資家やアナリストが強い関心を寄せています。",
+      "global_perspective": "世界的な金融センターとしての地位を回復させるため、取引時間の短さがボトルネックになっているという海外投資家からの指摘に応える動きと見られています。",
       "reading_time": "約1分"
     },
     {
       "id": 2,
-      "title_ja": "1月の日本の鉱工業生産、10月は予想に反して前月比1.6%減",
-      "original_title": "Japan’s Factory Output Unexpectedly Falls in October - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDdrdWRKX2NqRGZ4eTU1TmIxQ2NuTnhUUjNYckdkQ2NFOUdnVHM4bjRHaTlISGNXclM1UWJtSWZWWDhIODE5QTFBdDluWVlIRkU1dlZPTXJrSHZ2UkNueHkwdmhicTd0NUhMQlozWmN3bHpFRmRUUEkzZUE0YmFCbmRpSjA5YmtXWDdwNzRqSzZUN2pFRG9XZWlkZ2hpRFc1Wkx2Nm13?oc=5",
-      "category": "経済・ビジネス",
+      "title_ja": "日本とクウェート、原油の共同備蓄を拡大。エネルギー安保を強化",
+      "original_title": "Japan, Kuwait to expand joint crude oil stockpiling",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF?oc=5",
+      "category": "国際・政治",
       "tags": [
-        "鉱工業生産",
-        "製造業",
-        "経済指標"
+        "原油備蓄",
+        "クウェート",
+        "エネルギー安全保障"
       ],
       "summary_points": [
-        "10月の日本の鉱工業生産（国内の工場や鉱山での生産活動を示す指数）が前月比1.6%減少し、市場予想に反して落ち込みました。",
-        "自動車や機械セクターなど一部の主要産業における生産調整や国内外の需要の伸び悩みが影響したとみられています。",
-        "堅調とみられていた日本国内の製造業の回復ペースに不透明感が出てきたことが指摘されています。"
+        "日本政府とクウェート石油公社が、日本国内での原油の共同備蓄量を増やすことで合意しました。",
+        "日本は緊急時に備蓄を優先的に利用できる権利を持ち、クウェートはアジア市場への供給拠点として活用します。",
+        "中東情勢の不安定化を受け、エネルギー供給網の安定化を図る戦略的な協力関係の深化です。"
       ],
-      "global_perspective": "世界経済の減速懸念がある中、日本の製造業の足踏み状態が日本経済全体の成長シナリオにどう影響するか、海外メディアは慎重な姿勢で見守っています。",
+      "global_perspective": "資源の乏しい日本が、産油国との直接的な協力関係を通じて供給リスクを分散させる姿勢は、地政学的なリスク管理の好例として注目されています。",
       "reading_time": "約1分"
     },
     {
       "id": 3,
-      "title_ja": "都市部で広がるデータセンター建設ラッシュ、住民からの反発が激化",
-      "original_title": "Japan's data center boom faces growing revolt from urban residents - Japan Today",
-      "source": "Japan Today",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1hOZGZDTVo1M1lfU0N0WTdIanNla3RjWUJJNGxPT0taaURTRDZzckhBUkJRS1MwTG5KU085MDFIRWhackJaUzA5eDQ0SzNvdDVaWVVMQkFSZ0NsZGRETjU0VFRHZjB4dkw2aEp0N3I0dXhDOEJsOFBQeTdPeXZOamlxT25RVHJCVUhPN2YtVzJYdUZGWjhpbWNmME1sZ2tRNXdYZndCUGhhdEU?oc=5",
-      "category": "テクノロジー",
+      "title_ja": "米国、在日米軍駐留経費を巡り日本に「不要な要求」の懸念",
+      "original_title": "US picking a needless fight with Japan over base costs",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHVUQVBsQjhHREhxTHpLQ3JKUnV3QzNSX3pBVVIyTnhjRVpGaWN0dGlpX3h4MElXXzQwNFRWZ2hISGdMdHFKcVAwMGZJaW8xWlQweGRTbFdmNlc4dXkwZlJnN19NMEdrd3hIdU5WOHNBOTRYYmZZMGZqTk13UXN5aXp4dkFvakQzWUxSYzNR?oc=5",
+      "category": "国際・政治",
       "tags": [
-        "データセンター",
-        "AI",
-        "都市開発"
+        "日米同盟",
+        "駐留経費",
+        "防衛予算"
       ],
       "summary_points": [
-        "生成AIやクラウドサービスの普及に伴い日本国内でデータセンターの建設が急増する一方、都市部の住民からの反発が強まっています。",
-        "巨大な施設による景観の悪化や、冷却ファン等から発せられる騒音、さらには膨大な電力消費に対する懸念が主な理由です。",
-        "デジタルインフラの拡大と地域住民の生活環境の調和が、今後の都市計画における大きな課題となっています。"
+        "トランプ次期政権を見据え、米国が日本に対してさらなる駐留経費の負担増を求める可能性が指摘されています。",
+        "日本が既に防衛予算を大幅に増額している中での要求は、同盟関係に不必要な摩擦を生むリスクがあります。",
+        "アジアの安全保障環境が厳しさを増す中、コスト負担の議論が戦略的連携を損なうことへの懸念が示されています。"
       ],
-      "global_perspective": "世界的なAIブームの裏側で、日本でもインフラ構築と地域住民のコンセンサス形成という現代的な社会的ジレンマに直面している点が報じられています。",
+      "global_perspective": "同盟を「取引」と捉える米国内の政治的圧力に対し、日本がどのように論理的に対抗し、同盟の価値を再定義するかが試されています。",
       "reading_time": "約1分"
     },
     {
       "id": 4,
-      "title_ja": "第一生命グループ、豪チャレンジャー社へ修正買付提案を実施",
-      "original_title": "Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit, shares rise - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHpTTWZVTlF2eXFvOS0tQnBBQVRleGZ6V1FyVGlnNG9tOGxLZkJ6b1BkdnlGQUVmRnFkQXEzSVpYdmhoUDVJSzA3bVI0XzNCaVJzakc5T1ZYRWNJYTQxYnIwZ2NPS0JNOHRtaXJNZVMyZzg3ZHBKU2hRQkxCN1pjWlRWR3JIeW12TkwwOTc3STA5c0Ntaks1eHNEY3JuMDJsR0xtNk1wRVc1UENpUVExbGxrUWdMZ284MHlfNVlNQXpobFNpX25HOEVB?oc=5",
-      "category": "経済・ビジネス",
+      "title_ja": "金属価格高騰で日本の寺社が標的に。銅板盗難が深刻化",
+      "original_title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVUSWlLdS0zWVliX3BSQVRCc1JWSWowQm5DaWRvRWZ2cncwbm9hSFRuS2pERlF2WDZKY2p0Q1ktZUxmWUtQQl8yaWpFOTFzTUwtR29SNk5Fa0JCMXlrMUtFX3dJazZsQ2dNNzRMT014blRETTFoZ0hvNkI5ck10WkFVV3pPek85VVM4Q1RKMnhzTlNCNGxRRTRWck5VN2h0?oc=5",
+      "category": "社会・文化",
       "tags": [
-        "M&A",
-        "第一生命",
-        "海外展開"
+        "銅盗難",
+        "文化財保護",
+        "金属価格"
       ],
       "summary_points": [
-        "第一生命ホールディングスの傘下企業が、オーストラリアの大手金融・退職年金サービス企業であるチャレンジャー社に対して修正された買収提案を行いました。",
-        "この発表を受けて、オーストラリア市場におけるチャレンジャー社の株価が上昇するなどの反応が見られています。",
-        "国内市場の縮小を見据え、日本の金融機関による海外での事業拡大やM&A（企業の合併・買収）の動きが加速しています。"
+        "世界的な銅価格の上昇を背景に、日本の伝統的な寺院や神社の屋根から銅板が盗まれる被害が急増しています。",
+        "歴史的価値の高い建造物が損なわれるだけでなく、修復には多額の費用と専門技術が必要となります。",
+        "防犯カメラの設置や夜間パトロールなど、これまで「無防備」だった文化財の防犯体制の見直しが迫られています。"
       ],
-      "global_perspective": "日本の巨大な生命保険資本が海外の成長市場や資産運用分野を取り込もうとする積極的な動きとして、海外の金融・ビジネス界で注目されています。",
+      "global_perspective": "日本の治安の良さと、歴史的建造物が地域に開かれているという文化的特徴が、国際的な資源価格の変動という経済的要因によって脅かされている状況が報じられています。",
       "reading_time": "約1分"
     },
     {
       "id": 5,
-      "title_ja": "日本の2025年Eコマース市場は拡大継続、Nippon.comが分析",
-      "original_title": "Add to Cart: Japan’s E-Commerce Market Continued Its Climb in 2025 - Nippon.com",
-      "source": "Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvd0h2SWUxTVhIamFwc1BVd2oyakJ1TC1MNmtIcjRvdHYtaklPQUEydUNaNnRWRU5IdlQ4VkF2NWx0YmtoSFhRTkdjMzlUZmlsYjkxaQ?oc=5",
-      "category": "経済・ビジネス",
+      "title_ja": "都内駅での突き落とし事件、ホームドア未設置駅が狙われた可能性",
+      "original_title": "Chinese man arrested over train station death says he chose station without barriers",
+      "source": "Japan Today",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTZhWVNHUTFacnAza3JheFUyUUxoMTNORHZXcno3amtkeW9ZeHJRVWR2bU9NWVAyOW9CdWhhNzVPQTVhU25OTy1ZNnhvdDhlb2dkYXpzQjl2OVJlOFM5N1JqWnQ0NW1MNmNkM01mbDhYODAwNlItV3pwWk44ZXY5RVd2N3R0Tzk3Mi11eUtLWnMtZzMzZkNCMXlGRlV5NFp4ZkpjQjF3WHpxQzZ4S0l1YmU3MGY?oc=5",
+      "category": "社会・文化",
       "tags": [
-        "EC",
-        "小売",
-        "消費トレンド"
+        "ホームドア",
+        "鉄道安全",
+        "事件"
       ],
       "summary_points": [
-        "2025年も日本のEコマース（電子商取引）市場は堅調な成長を続け、消費者の購買行動のデジタルシフトがさらに定着しています。",
-        "キャッシュレス決済の普及や多様化する配送・受取サービスが、オンラインショッピングの利便性を高める原動力となっています。",
-        "実店舗とオンラインを融合させたオムニチャネル戦略など、小売業者のデジタル対応が生き残りのカギとなっています。"
+        "品川区の駅ホームで女性を突き落とし死亡させたとして、中国籍の男が逮捕されました。",
+        "容疑者は「ホームドアがない駅を選んだ」と供述しており、計画的な犯行であった可能性が浮上しています。",
+        "この事件を受け、日本の鉄道インフラにおけるホームドア設置の遅れと安全確保の重要性が改めて議論されています。"
       ],
-      "global_perspective": "現金主義が根強いと言われてきた日本でも、着実にデジタル経済やオンライン消費への移行が進んでいることが海外の読者に向けて解説されています。",
+      "global_perspective": "日本の鉄道は世界的に安全とされていますが、物理的な障壁（ホームドア）の欠如が犯罪の隙を与えているという脆弱性が海外メディアでも注目されています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 6,
+      "title_ja": "IAEA、福島処理水放出のモニタリングデータの正確性を再確認",
+      "original_title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan",
+      "source": "IAEA",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazdDNnZVZEdoNE5vUzJDRWs4RTlIUE9VNlNWMG1RX21sSDJyVmV6TFhlUHF1WWVseWJMWlBROEtXejZHUHFUbWtnS2RSSjVjeEFLcTFDY1VMR2lnSFM1UWVSTHMydlptVTVHSFlLeEdkQkxEUThfeHJiaWtrbDV2TDdObXFtbjJRQ3FQVW92enAtVENRajhoZUZscnBvWFVKSlEzQ3ozVi10ODRKTE56cDBvYWdDbXJZeHNBU2dfT2p6RVJZUWNSOFJ1blh1Rk1QcFZoY2NkTXEyMXNRajZ3WjZnUnpXQW0xM1AtVA?oc=5",
+      "category": "国際・政治",
+      "tags": [
+        "IAEA",
+        "福島第一原発",
+        "処理水"
+      ],
+      "summary_points": [
+        "IAEAと複数の国際的な研究所が、日本が報告している海洋モニタリングデータの正確性を改めて承認しました。",
+        "追加の測定措置においても、日本の分析手法と結果が高い信頼性を持っていることが確認されました。",
+        "透明性を維持するため、第三者機関による継続的な監視とデータ公開が今後も続けられます。"
+      ],
+      "global_perspective": "科学的根拠に基づいた安全性の証明を継続することで、国際社会、特に近隣諸国からの懸念を払拭しようとする日本の取り組みが評価されています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 7,
+      "title_ja": "日本の「国民病」花粉症、舌下免疫療法が新たな希望に",
+      "original_title": "Fighting back against Japanese cedar pollinosis: Q&A on sublingual immunotherapy",
+      "source": "Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RxR3luemZ2YVVqUzlaN2IzVlBIWWpnSklfZUJSb2ViXzJ3UlRpODl4MUpoWXN1ZGE4QVhqdFE1MjBNZVZyTWxhTzBNWnI5U3lBSERHSjNQbE5lN0VrblAxN3pwOG5IbzJtdlpBTmlkVjRKR1RpV08teXJQcG9fUm9fVkVNVUlHV3Y0?oc=5",
+      "category": "テクノロジー",
+      "tags": [
+        "花粉症",
+        "舌下免疫療法",
+        "医療トレンド"
+      ],
+      "summary_points": [
+        "スギ花粉症に悩む多くの日本人に対し、根本的な体質改善を目指す「舌下免疫療法」の普及が進んでいます。",
+        "少量の抽出エキスを毎日服用することで免疫を慣らす治療法で、数年の継続により高い改善効果が期待できます。",
+        "労働生産性の低下を招く社会問題に対し、対症療法ではない医療アプローチが注目を集めています。"
+      ],
+      "global_perspective": "日本特有の広大なスギ林がもたらす公衆衛生上の課題に対し、最新の免疫療法がどのように社会的な経済損失を軽減できるかという視点で報じられています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 8,
+      "title_ja": "カザフスタンから日本への初の直行便が就航。交流拡大へ",
+      "original_title": "Air Astana Launches First Direct Flights to Japan",
+      "source": "The Astana Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYy1QSW9zWE00dWZETWpiOG12VDN0R2I5VUZWSVBqcUx0X1k3LUhPVmw2VTBJaHBPUC14Q1QtM0N1eUdyWmFKM3dQc2Mzc2RpN2QwU21jTDBsX1ZBbVFxSl9jSGtJVGhESS1fZVdNNTBURVBFcnQ4WnFIMlQzVUNJWWRDaVRBUlRwa2xOMHd0LVFZUUlLc2VKMTNDUDFlWFlNbHVsbTFsTXpXUTZQRGt3bGNlRnhvYUtaVmxV?oc=5",
+      "category": "観光・トレンド",
+      "tags": [
+        "カザフスタン",
+        "直行便",
+        "エア・アスタナ"
+      ],
+      "summary_points": [
+        "カザフスタンのエア・アスタナが、同国と日本を結ぶ初の直行便の運航を開始します。",
+        "中央アジアと日本の距離を縮めることで、ビジネス、観光、文化交流のさらなる活性化が期待されています。",
+        "カザフスタン政府が進める航空ネットワークの拡大と、日本との経済関係強化の一環です。"
+      ],
+      "global_perspective": "中央アジア諸国がロシア依存を脱却し、日本を含む東アジアとの直接的な繋がりを強化しようとする地政学的な動きの一端として捉えられています。",
       "reading_time": "約1分"
     }
   ]
