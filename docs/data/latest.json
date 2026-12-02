@@ -1,166 +1,126 @@
 {
-  "updated_at": "2026-12-01 19:01 JST",
-  "date": "2026-12-01",
-  "total_articles": 8,
+  "updated_at": "2026-12-03 01:53 JST",
+  "date": "2026-12-03",
+  "total_articles": 6,
   "articles": [
     {
       "id": 1,
-      "title_ja": "東証、取引時間のさらなる延長を検討か。市場活性化へ",
-      "original_title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhHNnI0T1N0SmhVZTBjb3hvTmREMmtxQ3VEa0R2cDJfWC1pdUlCNWJHTUoyWWdFZHM2SEZHWWY2WHpCdENKNWh4MThaZGlIby14ai01c3l3a3VzVjhySHBhNlgzZEZIQW1xZXY4X1lRMmtCYnl4WXBxM3JXWFF4M21nbFlFaHNscWpod24wRXdVbU1pVTh5bXYtdTA3TDVMamxHMkh2WUh3QQ?oc=5",
+      "title_ja": "ウォーレン・バフェット氏の日本株投資、200億ドルの大成功に",
+      "original_title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS3lRYzRrMnZ4bGFtSElTQnRaN2NGdWp2YjRWV2QxTXFKdkplUHQzRUlBN1ZFRldxNDFLQmRQVnhLZmUtTVdOeTVFNnF3Z3dRSEpvMFYtTU41WHI0NW8tUFIzZ3I4b1pMVGpTemRRc1c3c3BLczZEYUZDN2lGeXBzOFJKOU1tbjRpOHFn0gGQAUFVX3lxTE1jMVpXTU5FOHpSbWIzc05QRGl0QjJyZEJLMXhiTDZGakhvUU1XOW1URzVNVko1aFlvSnV2Unh6TjhJSll1b1dDeVNlcFVoZ2s2STN6LUNYbE92V0dmanJyNHNNaHV4WlJyeWp4WHkxZ0U4aTFqZFhYMVhPeUV5Y3hHa0RVUW9ONzVpdXotU29HZw?oc=5",
       "category": "経済・ビジネス",
       "tags": [
-        "東証",
-        "株式市場",
-        "JPX"
+        "ウォーレン・バフェット",
+        "日本株",
+        "投資"
       ],
       "summary_points": [
-        "日本取引所グループ（JPX）が、投資家の利便性向上を目的に取引時間の延長を検討しています。",
-        "2024年11月に30分延長されたばかりですが、さらなる延長で欧米市場との重複を増やす狙いがあります。",
-        "システム運用の負荷や証券会社のコスト増といった課題に対し、慎重な議論が進められています。"
+        "著名投資家ウォーレン・バフェット氏による日本の商社株への投資が、200億ドル規模の巨大な利益を生み出したことが報じられています。",
+        "他国が日本市場に慎重だった時期に行われたこの大規模な投資は、日本経済の潜在力を再評価させる契機となりました。",
+        "海外メディアは、バフェット氏の長期的な視点と日本企業のガバナンス改善への期待が成功の鍵だったと分析しています。"
       ],
-      "global_perspective": "世界的な金融センターとしての地位を回復させるため、取引時間の短さがボトルネックになっているという海外投資家からの指摘に応える動きと見られています。",
+      "global_perspective": "欧米メディアは、日本株に対する長年の冷ややかな見方がバフェット氏の参入によって一変し、海外投資家の日本市場への信頼回復に大きく寄与したと高く評価しています。",
       "reading_time": "約1分"
     },
     {
       "id": 2,
-      "title_ja": "日本とクウェート、原油の共同備蓄を拡大。エネルギー安保を強化",
-      "original_title": "Japan, Kuwait to expand joint crude oil stockpiling",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF?oc=5",
+      "title_ja": "中国、日本への対抗措置として東シナ海で空軍パトロールを実施",
+      "original_title": "China holds air patrols in East China Sea in response to Japan",
+      "source": "The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kQ0x0SjNwSnlrZm9TQk1tN2EzcW14X3NyZTBfam1SY25QeWhDdEdsZnVsc00yMkJQZEhHOUFUOTVfZl9QYU1mQ3FHTXItRDh1VGZOMTdkUEVTSnN6N1dUTDZiZXhycUpVZDJqSEdFd01zM3hKUng2WGtPRUU4Mjg?oc=5",
       "category": "国際・政治",
       "tags": [
-        "原油備蓄",
-        "クウェート",
-        "エネルギー安全保障"
+        "中国",
+        "東シナ海",
+        "安全保障"
       ],
       "summary_points": [
-        "日本政府とクウェート石油公社が、日本国内での原油の共同備蓄量を増やすことで合意しました。",
-        "日本は緊急時に備蓄を優先的に利用できる権利を持ち、クウェートはアジア市場への供給拠点として活用します。",
-        "中東情勢の不安定化を受け、エネルギー供給網の安定化を図る戦略的な協力関係の深化です。"
+        "中国軍が日本の動向への対抗措置として、東シナ海で空軍の警戒パトロールを実施したと発表しました。",
+        "両国間の緊張が続く海域において、軍事的な牽制（けんせい）の動きが依然として活発化しています。",
+        "地域の安全保障環境に対する懸念が、国際社会の間で改めて高まっています。"
       ],
-      "global_perspective": "資源の乏しい日本が、産油国との直接的な協力関係を通じて供給リスクを分散させる姿勢は、地政学的なリスク管理の好例として注目されています。",
+      "global_perspective": "アジア太平洋地域の地政学的リスクの高まりを伝えるニュースとして、欧米メディアも安全保障上の摩擦点として警戒感を持って報じています。",
       "reading_time": "約1分"
     },
     {
       "id": 3,
-      "title_ja": "米国、在日米軍駐留経費を巡り日本に「不要な要求」の懸念",
-      "original_title": "US picking a needless fight with Japan over base costs",
-      "source": "Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHVUQVBsQjhHREhxTHpLQ3JKUnV3QzNSX3pBVVIyTnhjRVpGaWN0dGlpX3h4MElXXzQwNFRWZ2hISGdMdHFKcVAwMGZJaW8xWlQweGRTbFdmNlc4dXkwZlJnN19NMEdrd3hIdU5WOHNBOTRYYmZZMGZqTk13UXN5aXp4dkFvakQzWUxSYzNR?oc=5",
-      "category": "国際・政治",
+      "title_ja": "L.L.Bean、2027年に日本事業を終了へ 米国事業に集中",
+      "original_title": "LLBean to shutter Japan operations, focus on US expansion in 2027",
+      "source": "Mainebiz",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjZfQk1mM0YyQ1VNWnFfdTZHR1UxOTVEVUxZLTJRWE16VUdlQVNxWUxZUi1hUjNiZHZBU0ZUeDlBd0p4a0p4eW96NnE5d0pPb0N0RXdDOHhfU180U1lhQmsyeWdIdGFJaUZqRjhuX3hOLVJZdm9MX3pydnJsNE9JbkczRk13VjNDcUFXenlVM0FoTFJNdk9NYkl3?oc=5",
+      "category": "経済・ビジネス",
       "tags": [
-        "日米同盟",
-        "駐留経費",
-        "防衛予算"
+        "L.L.Bean",
+        "アパレル",
+        "撤退"
       ],
       "summary_points": [
-        "トランプ次期政権を見据え、米国が日本に対してさらなる駐留経費の負担増を求める可能性が指摘されています。",
-        "日本が既に防衛予算を大幅に増額している中での要求は、同盟関係に不必要な摩擦を生むリスクがあります。",
-        "アジアの安全保障環境が厳しさを増す中、コスト負担の議論が戦略的連携を損なうことへの懸念が示されています。"
+        "米国のアウトドアブランド「L.L.Bean（エル・エル・ビーン）」が、2027年をもって日本での事業を終了する方針を固めました。",
+        "今後は祖国である米国市場での事業拡大や投資に経営資源を集中させる計画です。",
+        "長年日本のファンに親しまれてきた海外老舗ブランドの戦略転換として注目を集めています。"
       ],
-      "global_perspective": "同盟を「取引」と捉える米国内の政治的圧力に対し、日本がどのように論理的に対抗し、同盟の価値を再定義するかが試されています。",
+      "global_perspective": "海外ビジネスメディアは、グローバル企業が地域ごとの採算性を見直し、本国市場や成長地域へリソースを再配分する世界的なトレンドの一環として伝えています。",
       "reading_time": "約1分"
     },
     {
       "id": 4,
-      "title_ja": "金属価格高騰で日本の寺社が標的に。銅板盗難が深刻化",
-      "original_title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVUSWlLdS0zWVliX3BSQVRCc1JWSWowQm5DaWRvRWZ2cncwbm9hSFRuS2pERlF2WDZKY2p0Q1ktZUxmWUtQQl8yaWpFOTFzTUwtR29SNk5Fa0JCMXlrMUtFX3dJazZsQ2dNNzRMT014blRETTFoZ0hvNkI5ck10WkFVV3pPek85VVM4Q1RKMnhzTlNCNGxRRTRWck5VN2h0?oc=5",
-      "category": "社会・文化",
+      "title_ja": "日本の「原潜保有」計画が防衛政策をめぐる議論に火花",
+      "original_title": "Japan's nuclear sub plans open divisive defense debate",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSERlWE0tenlVTVVsWlpsanNtN2VfdzFib1l3T0I0YUVCSlBnRXdEM3dzYlpvN3dqeVN0UlY1LWdmODVTWnNfVWUzaGFDaTNzRjMxOGZSaHh6NXFGcUVGUFEzV2x2TWthaVBVQ2R0LXI2d2FCLXNPT1ZzS3lHQU92cjR3T0ZibUNlU2k4WVpKTFhVZV9WRUloSXh3X2t3UFdOZXfSAaIBQVVfeXFMUEFNYklXVUZkUEtBVkR3YW42WXpHclpzSTVPbW1mTWxXNzRlaWVxdmNnc2E3ZHdlT0xjTVBzNFNFRUxDUVF6ZzJxU1hMako5UllnN0l6eVY0MEtjY2t5TnJTbDNLcnpIVFR4WGdEeWNTN2pkSmRHbFhxaHlPcmplNVNiZUpscnFrSHFTQTEwWDl5TVEtT1JEZDJKMDRyTnY1TURn?oc=5",
+      "category": "国際・政治",
       "tags": [
-        "銅盗難",
-        "文化財保護",
-        "金属価格"
+        "防衛",
+        "原子力潜水艦",
+        "安全保障政策"
       ],
       "summary_points": [
-        "世界的な銅価格の上昇を背景に、日本の伝統的な寺院や神社の屋根から銅板が盗まれる被害が急増しています。",
-        "歴史的価値の高い建造物が損なわれるだけでなく、修復には多額の費用と専門技術が必要となります。",
-        "防犯カメラの設置や夜間パトロールなど、これまで「無防備」だった文化財の防犯体制の見直しが迫られています。"
+        "日本国内で原子力潜水艦の保有に関する議論が浮上し、防衛政策のあり方をめぐり賛否両論の論争が巻き起こっています。",
+        "戦後の「専守防衛」の原則や非核三原則との整合性を巡り、政治的・社会的な議論が活発化しています。",
+        "周辺国の安全保障環境の変化に対応するための新たな防衛オプションとして、専門家の間でも意見が分かれています。"
       ],
-      "global_perspective": "日本の治安の良さと、歴史的建造物が地域に開かれているという文化的特徴が、国際的な資源価格の変動という経済的要因によって脅かされている状況が報じられています。",
+      "global_perspective": "欧米メディアは、従来の日本の安全保障政策からの大きな転換点になり得るテーマとして、その政治的・外交的影響を慎重に見極めようとしています。",
       "reading_time": "約1分"
     },
     {
       "id": 5,
-      "title_ja": "都内駅での突き落とし事件、ホームドア未設置駅が狙われた可能性",
-      "original_title": "Chinese man arrested over train station death says he chose station without barriers",
-      "source": "Japan Today",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTZhWVNHUTFacnAza3JheFUyUUxoMTNORHZXcno3amtkeW9ZeHJRVWR2bU9NWVAyOW9CdWhhNzVPQTVhU25OTy1ZNnhvdDhlb2dkYXpzQjl2OVJlOFM5N1JqWnQ0NW1MNmNkM01mbDhYODAwNlItV3pwWk44ZXY5RVd2N3R0Tzk3Mi11eUtLWnMtZzMzZkNCMXlGRlV5NFp4ZkpjQjF3WHpxQzZ4S0l1YmU3MGY?oc=5",
-      "category": "社会・文化",
+      "title_ja": "日本政府、「トク匿名流（トクユウ）」犯罪グループの端末を遠隔解析する新法を制定",
+      "original_title": "Japan Enacts Law for Remote Analysis of \"Tokuryu\" Devices",
+      "source": "Nippon.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16NERaQWEwZWxqQzIza3cwR1RzSmRyLWJFb3cwNmdEbXZfamZJTVZOZGFvLXFrVFF3MHJzOTlEdmxZcncwQ2pfZW80SHBWcndJNkxUWA?oc=5",
+      "category": "テクノロジー",
       "tags": [
-        "ホームドア",
-        "鉄道安全",
-        "事件"
+        "サイバー犯罪",
+        "セキュリティ",
+        "法改正"
       ],
       "summary_points": [
-        "品川区の駅ホームで女性を突き落とし死亡させたとして、中国籍の男が逮捕されました。",
-        "容疑者は「ホームドアがない駅を選んだ」と供述しており、計画的な犯行であった可能性が浮上しています。",
-        "この事件を受け、日本の鉄道インフラにおけるホームドア設置の遅れと安全確保の重要性が改めて議論されています。"
+        "日本政府は、匿名・流動型犯罪グループ（トクユウ）が使用する通信端末を捜査機関が遠隔で解析することを可能にする法律を制定しました。",
+        "巧妙化する組織犯罪や闇バイト関連の犯罪に対抗するため、デジタル捜査の権限を強化する狙いがあります。",
+        "プライバシー保護と犯罪捜査のバランスをどう取るかについても、今後の運用が注目されています。"
       ],
-      "global_perspective": "日本の鉄道は世界的に安全とされていますが、物理的な障壁（ホームドア）の欠如が犯罪の隙を与えているという脆弱性が海外メディアでも注目されています。",
+      "global_perspective": "海外のテック・治安関連メディアは、組織的な匿名犯罪への法的な対抗手段として、日本がサイバー捜査の枠組みを急速に近代化させている事例として報じています。",
       "reading_time": "約1分"
     },
     {
       "id": 6,
-      "title_ja": "IAEA、福島処理水放出のモニタリングデータの正確性を再確認",
-      "original_title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan",
-      "source": "IAEA",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazdDNnZVZEdoNE5vUzJDRWs4RTlIUE9VNlNWMG1RX21sSDJyVmV6TFhlUHF1WWVseWJMWlBROEtXejZHUHFUbWtnS2RSSjVjeEFLcTFDY1VMR2lnSFM1UWVSTHMydlptVTVHSFlLeEdkQkxEUThfeHJiaWtrbDV2TDdObXFtbjJRQ3FQVW92enAtVENRajhoZUZscnBvWFVKSlEzQ3ozVi10ODRKTE56cDBvYWdDbXJZeHNBU2dfT2p6RVJZUWNSOFJ1blh1Rk1QcFZoY2NkTXEyMXNRajZ3WjZnUnpXQW0xM1AtVA?oc=5",
-      "category": "国際・政治",
-      "tags": [
-        "IAEA",
-        "福島第一原発",
-        "処理水"
-      ],
-      "summary_points": [
-        "IAEAと複数の国際的な研究所が、日本が報告している海洋モニタリングデータの正確性を改めて承認しました。",
-        "追加の測定措置においても、日本の分析手法と結果が高い信頼性を持っていることが確認されました。",
-        "透明性を維持するため、第三者機関による継続的な監視とデータ公開が今後も続けられます。"
-      ],
-      "global_perspective": "科学的根拠に基づいた安全性の証明を継続することで、国際社会、特に近隣諸国からの懸念を払拭しようとする日本の取り組みが評価されています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 7,
-      "title_ja": "日本の「国民病」花粉症、舌下免疫療法が新たな希望に",
-      "original_title": "Fighting back against Japanese cedar pollinosis: Q&A on sublingual immunotherapy",
-      "source": "Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RxR3luemZ2YVVqUzlaN2IzVlBIWWpnSklfZUJSb2ViXzJ3UlRpODl4MUpoWXN1ZGE4QVhqdFE1MjBNZVZyTWxhTzBNWnI5U3lBSERHSjNQbE5lN0VrblAxN3pwOG5IbzJtdlpBTmlkVjRKR1RpV08teXJQcG9fUm9fVkVNVUlHV3Y0?oc=5",
-      "category": "テクノロジー",
-      "tags": [
-        "花粉症",
-        "舌下免疫療法",
-        "医療トレンド"
-      ],
-      "summary_points": [
-        "スギ花粉症に悩む多くの日本人に対し、根本的な体質改善を目指す「舌下免疫療法」の普及が進んでいます。",
-        "少量の抽出エキスを毎日服用することで免疫を慣らす治療法で、数年の継続により高い改善効果が期待できます。",
-        "労働生産性の低下を招く社会問題に対し、対症療法ではない医療アプローチが注目を集めています。"
-      ],
-      "global_perspective": "日本特有の広大なスギ林がもたらす公衆衛生上の課題に対し、最新の免疫療法がどのように社会的な経済損失を軽減できるかという視点で報じられています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 8,
-      "title_ja": "カザフスタンから日本への初の直行便が就航。交流拡大へ",
-      "original_title": "Air Astana Launches First Direct Flights to Japan",
-      "source": "The Astana Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYy1QSW9zWE00dWZETWpiOG12VDN0R2I5VUZWSVBqcUx0X1k3LUhPVmw2VTBJaHBPUC14Q1QtM0N1eUdyWmFKM3dQc2Mzc2RpN2QwU21jTDBsX1ZBbVFxSl9jSGtJVGhESS1fZVdNNTBURVBFcnQ4WnFIMlQzVUNJWWRDaVRBUlRwa2xOMHd0LVFZUUlLc2VKMTNDUDFlWFlNbHVsbTFsTXpXUTZQRGt3bGNlRnhvYUtaVmxV?oc=5",
+      "title_ja": "ハワイ、観光客減少を受けて日本との関係強化に意欲",
+      "original_title": "Hawaii seeks stronger Japan ties as visitor numbers decline",
+      "source": "Hawaii News Now",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBaelYwWG9sc2hyM1NpU05yNTNFUHRqclZWZEMyd2NzOFBWR0dETU5mZHB4SDVJaDFYMndYV2M0VVpsTWFWVTY4X3BEQzhiZmZPb2lwYzQ5Ujk4WU9oMThiRU5kZHpkcVZadWw0UWNaY0thTHdFNjE1ck44WDloRnNHcURwdXNHeDN5QkdXRDFOQVhIaDJkMnIya1Y3WXfSAbMBQVVfeXFMT0ZVNzVjSDdwNjBQWS1sejBIVk9VZExOa1BYUW9KMFZJRTdFODhmeTBtQ09tWjg5X2JuY3d4a0tDWVY2aUJlZ2NIaFYtbUs3NlR4NERKVjRTNjRiNHdZWDlucXJwcTZsaGQ1Mmp0U21SUFE0TlJfV0ppTTY0M0VlWjhzdFNNdzdXU1FBd2dIOC1tNnRDU2lFS0N2MklfdGNYaG1nUHgyRnR0SmJhS0hsNGZRcjA?oc=5",
       "category": "観光・トレンド",
       "tags": [
-        "カザフスタン",
-        "直行便",
-        "エア・アスタナ"
+        "ハワイ",
+        "観光",
+        "インバウンド"
       ],
       "summary_points": [
-        "カザフスタンのエア・アスタナが、同国と日本を結ぶ初の直行便の運航を開始します。",
-        "中央アジアと日本の距離を縮めることで、ビジネス、観光、文化交流のさらなる活性化が期待されています。",
-        "カザフスタン政府が進める航空ネットワークの拡大と、日本との経済関係強化の一環です。"
+        "日本人観光客の回復が予想を下回る中、ハワイの自治体や観光関係者が日本との結びつきを強めるための新たなアプローチを模索しています。",
+        "円安や旅行コストの上昇が、ハワイを訪れる日本人旅行者の足かせとなっている現状が背景にあります。",
+        "ハワイ経済にとって重要な日本市場を取り戻すため、現地では様々な誘客キャンペーンや関係修復の動きが進められています。"
       ],
-      "global_perspective": "中央アジア諸国がロシア依存を脱却し、日本を含む東アジアとの直接的な繋がりを強化しようとする地政学的な動きの一端として捉えられています。",
+      "global_perspective": "海外の地域ニュースでは、円安がもたらす日本人旅行者の海外旅行離れと、それに依存してきた観光地側の経済的苦境を映し出す象徴的なトピックとして取り上げられています。",
       "reading_time": "約1分"
     }
   ]
