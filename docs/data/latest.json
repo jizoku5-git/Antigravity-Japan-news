@@ -1,14 +1,74 @@
 {
-  "updated_at": "2026-12-03 01:53 JST",
-  "date": "2026-12-03",
-  "total_articles": 6,
+  "updated_at": "2026-12-04 06:02 JST",
+  "date": "2026-12-04",
+  "total_articles": 8,
   "articles": [
     {
       "id": 1,
-      "title_ja": "ウォーレン・バフェット氏の日本株投資、200億ドルの大成功に",
-      "original_title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS3lRYzRrMnZ4bGFtSElTQnRaN2NGdWp2YjRWV2QxTXFKdkplUHQzRUlBN1ZFRldxNDFLQmRQVnhLZmUtTVdOeTVFNnF3Z3dRSEpvMFYtTU41WHI0NW8tUFIzZ3I4b1pMVGpTemRRc1c3c3BLczZEYUZDN2lGeXBzOFJKOU1tbjRpOHFn0gGQAUFVX3lxTE1jMVpXTU5FOHpSbWIzc05QRGl0QjJyZEJLMXhiTDZGakhvUU1XOW1URzVNVko1aFlvSnV2Unh6TjhJSll1b1dDeVNlcFVoZ2s2STN6LUNYbE92V0dmanJyNHNNaHV4WlJyeWp4WHkxZ0U4aTFqZFhYMVhPeUV5Y3hHa0RVUW9ONzVpdXotU29HZw?oc=5",
+      "title_ja": "米財務省と日本財務相が為替を協議、円の動向に関心高まる",
+      "original_title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
+      "category": "経済・ビジネス",
+      "tags": [
+        "為替",
+        "円安",
+        "日米関係"
+      ],
+      "summary_points": [
+        "ベッセント米財務長官と片山日本財務相が、円の動向について直接協議を行いました。",
+        "日米の通貨当局間での連携強化が示唆され、今後の為替市場への影響に注目が集まっています。",
+        "米当局側も日本側の為替政策や市場の動向を注視している姿勢が浮き彫りになりました。"
+      ],
+      "global_perspective": "米メディアは、日米の財務トップによる会談が為替介入や金融政策の方向性に与える心理的影響を警戒感を持って伝えています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 2,
+      "title_ja": "ウーバーイーツ日本法人、独占契約を巡り独占禁止法の審査対象に",
+      "original_title": "Uber Eats Japan Faces Antitrust Scrutiny Over Exclusive Restaurant Deals - PYMNTS.com",
+      "source": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWdOQWhzZTNWWVhXTTRmNzQxOXJwcEtPbUltRElSSm43ZDlueW1qY2k3c2xWNW1BTWdnclpUYlpuYnlxMjI5QmNuenhlV2pEeWVyY1N5Nlk5SHJaTkNZdldZZmRHbDBIYzRndlVpVFh6d1BuMVk0eUNVZTI2cWJuX08tamxvcmd3Nl9lOF9PaXRKZmJPUDV3NVBKbnlWb1RFMTRTNnREeE5MZw?oc=5",
+      "category": "経済・ビジネス",
+      "tags": [
+        "独占禁止法",
+        "フードデリバリー",
+        "規制"
+      ],
+      "summary_points": [
+        "ウーバーイーツジャパンが、飲食店との独占的な契約を巡り、公正取引委員会などの独占禁止法上の審査を受けていることが報じられました。",
+        "競合他社の参入障壁を高めているのではないかという点が主な懸念材料とされています。",
+        "プラットフォーム企業に対する世界的な規制強化の波が日本市場にも及んでいます。"
+      ],
+      "global_perspective": "海外メディアは、テック大手の独占的慣行に対する日本の規制当局の姿勢が、グローバル企業のビジネス戦略にどう影響するかに関心を寄せています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 3,
+      "title_ja": "ビットコインが安全保障の懸念で下落、日米は円を巡る協力を誓約",
+      "original_title": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+      "category": "経済・ビジネス",
+      "tags": [
+        "暗号資産",
+        "為替",
+        "経済安全保障"
+      ],
+      "summary_points": [
+        "暗号資産（仮想通貨）市場でビットコインが安全保障上の懸念から急落しました。",
+        "同時に、米国と日本が為替市場（円）の安定に向けた協力を改めて誓約したことが伝えられています。",
+        "マクロ経済の不確実性が高まる中、金融市場と暗号資産市場の連動性が意識されています。"
+      ],
+      "global_perspective": "国際金融ニュースとして、暗号資産の急変動と、G7主要国間での通貨協調の動きが対比して大きく報じられています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 4,
+      "title_ja": "バフェット氏が日本株への投資方針を転換した理由とは",
+      "original_title": "Why Buffett Changed His Mind on Japan, His Last Big Bet - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVVnVlRzYkY5SUVHa3FiVUZBekpOQ2Y3dDRWUGwtMUhKYWNEcUpWV01GMlhWdmVoMURFZTdrUGxubmNncnJmZS1YcFZpUGt5Z2o5amVxN0ZZcUJRRGs3SE9GUUFhTExYbW1RQzVEWUsxZEdwZVVLaURWTExaZlpzSzEwd25zRHlJalBMWjdkX01qQ3hXMXVOaER2d09OY3p1SURKQVB4TnpRM2V1?oc=5",
       "category": "経済・ビジネス",
       "tags": [
         "ウォーレン・バフェット",
@@ -16,111 +76,91 @@
         "投資"
       ],
       "summary_points": [
-        "著名投資家ウォーレン・バフェット氏による日本の商社株への投資が、200億ドル規模の巨大な利益を生み出したことが報じられています。",
-        "他国が日本市場に慎重だった時期に行われたこの大規模な投資は、日本経済の潜在力を再評価させる契機となりました。",
-        "海外メディアは、バフェット氏の長期的な視点と日本企業のガバナンス改善への期待が成功の鍵だったと分析しています。"
+        "著名投資家ウォーレン・バフェット氏が日本の総合商社株などに対する見方を変え、巨額投資に踏み切った背景が分析されています。",
+        "日本の安定したガバナンス改革や割安な株価水準が、長期投資家にとって大きな魅力として映った形です。",
+        "バフェット氏にとって「最後の大口投資」とも言える日本市場への評価が詳しく解説されています。"
       ],
-      "global_perspective": "欧米メディアは、日本株に対する長年の冷ややかな見方がバフェット氏の参入によって一変し、海外投資家の日本市場への信頼回復に大きく寄与したと高く評価しています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 2,
-      "title_ja": "中国、日本への対抗措置として東シナ海で空軍パトロールを実施",
-      "original_title": "China holds air patrols in East China Sea in response to Japan",
-      "source": "The Japan Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kQ0x0SjNwSnlrZm9TQk1tN2EzcW14X3NyZTBfam1SY25QeWhDdEdsZnVsc00yMkJQZEhHOUFUOTVfZl9QYU1mQ3FHTXItRDh1VGZOMTdkUEVTSnN6N1dUTDZiZXhycUpVZDJqSEdFd01zM3hKUng2WGtPRUU4Mjg?oc=5",
-      "category": "国際・政治",
-      "tags": [
-        "中国",
-        "東シナ海",
-        "安全保障"
-      ],
-      "summary_points": [
-        "中国軍が日本の動向への対抗措置として、東シナ海で空軍の警戒パトロールを実施したと発表しました。",
-        "両国間の緊張が続く海域において、軍事的な牽制（けんせい）の動きが依然として活発化しています。",
-        "地域の安全保障環境に対する懸念が、国際社会の間で改めて高まっています。"
-      ],
-      "global_perspective": "アジア太平洋地域の地政学的リスクの高まりを伝えるニュースとして、欧米メディアも安全保障上の摩擦点として警戒感を持って報じています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 3,
-      "title_ja": "L.L.Bean、2027年に日本事業を終了へ 米国事業に集中",
-      "original_title": "LLBean to shutter Japan operations, focus on US expansion in 2027",
-      "source": "Mainebiz",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjZfQk1mM0YyQ1VNWnFfdTZHR1UxOTVEVUxZLTJRWE16VUdlQVNxWUxZUi1hUjNiZHZBU0ZUeDlBd0p4a0p4eW96NnE5d0pPb0N0RXdDOHhfU180U1lhQmsyeWdIdGFJaUZqRjhuX3hOLVJZdm9MX3pydnJsNE9JbkczRk13VjNDcUFXenlVM0FoTFJNdk9NYkl3?oc=5",
-      "category": "経済・ビジネス",
-      "tags": [
-        "L.L.Bean",
-        "アパレル",
-        "撤退"
-      ],
-      "summary_points": [
-        "米国のアウトドアブランド「L.L.Bean（エル・エル・ビーン）」が、2027年をもって日本での事業を終了する方針を固めました。",
-        "今後は祖国である米国市場での事業拡大や投資に経営資源を集中させる計画です。",
-        "長年日本のファンに親しまれてきた海外老舗ブランドの戦略転換として注目を集めています。"
-      ],
-      "global_perspective": "海外ビジネスメディアは、グローバル企業が地域ごとの採算性を見直し、本国市場や成長地域へリソースを再配分する世界的なトレンドの一環として伝えています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 4,
-      "title_ja": "日本の「原潜保有」計画が防衛政策をめぐる議論に火花",
-      "original_title": "Japan's nuclear sub plans open divisive defense debate",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSERlWE0tenlVTVVsWlpsanNtN2VfdzFib1l3T0I0YUVCSlBnRXdEM3dzYlpvN3dqeVN0UlY1LWdmODVTWnNfVWUzaGFDaTNzRjMxOGZSaHh6NXFGcUVGUFEzV2x2TWthaVBVQ2R0LXI2d2FCLXNPT1ZzS3lHQU92cjR3T0ZibUNlU2k4WVpKTFhVZV9WRUloSXh3X2t3UFdOZXfSAaIBQVVfeXFMUEFNYklXVUZkUEtBVkR3YW42WXpHclpzSTVPbW1mTWxXNzRlaWVxdmNnc2E3ZHdlT0xjTVBzNFNFRUxDUVF6ZzJxU1hMako5UllnN0l6eVY0MEtjY2t5TnJTbDNLcnpIVFR4WGdEeWNTN2pkSmRHbFhxaHlPcmplNVNiZUpscnFrSHFTQTEwWDl5TVEtT1JEZDJKMDRyTnY1TURn?oc=5",
-      "category": "国際・政治",
-      "tags": [
-        "防衛",
-        "原子力潜水艦",
-        "安全保障政策"
-      ],
-      "summary_points": [
-        "日本国内で原子力潜水艦の保有に関する議論が浮上し、防衛政策のあり方をめぐり賛否両論の論争が巻き起こっています。",
-        "戦後の「専守防衛」の原則や非核三原則との整合性を巡り、政治的・社会的な議論が活発化しています。",
-        "周辺国の安全保障環境の変化に対応するための新たな防衛オプションとして、専門家の間でも意見が分かれています。"
-      ],
-      "global_perspective": "欧米メディアは、従来の日本の安全保障政策からの大きな転換点になり得るテーマとして、その政治的・外交的影響を慎重に見極めようとしています。",
+      "global_perspective": "米経済メディアは、バフェット氏の成功事例が他の海外機関投資家を日本市場へ呼び込む起爆剤になったと高く評価しています。",
       "reading_time": "約1分"
     },
     {
       "id": 5,
-      "title_ja": "日本政府、「トク匿名流（トクユウ）」犯罪グループの端末を遠隔解析する新法を制定",
-      "original_title": "Japan Enacts Law for Remote Analysis of \"Tokuryu\" Devices",
-      "source": "Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16NERaQWEwZWxqQzIza3cwR1RzSmRyLWJFb3cwNmdEbXZfamZJTVZOZGFvLXFrVFF3MHJzOTlEdmxZcncwQ2pfZW80SHBWcndJNkxUWA?oc=5",
-      "category": "テクノロジー",
+      "title_ja": "野沢温泉の魅力、パウダースノーから日本酒バーまでナショナルジオグラフィックが紹介",
+      "original_title": "From Powder Snow and Olympic Slopes to Sake Bars in Japan's Nozawa Onsen - National Geographic",
+      "source": "National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZWFKZ3MyNFR1QnhtNGJfdjJMdW5Pd1JFWHpGQl9zeTdQY0pBQV8wSEQ4ZkNNQmdIUnQ0Z0FSY241SkcxenR5Q1YtZGdQN0hsVEd0cExuZ0pxWmVrWDJiVlo4eDdTZ3BpcUx0Vk9BVUluOWx0ZEtnSzBJcG9tMWdqem15SGJocXROWjlPNFhIYlpwZ3M1blJULVV4aDVFWmJHT0Flb0ZmbUN4Wi1hZW9fRF9UTkhfR0lmUGhhQjl3?oc=5",
+      "category": "観光・トレンド",
       "tags": [
-        "サイバー犯罪",
-        "セキュリティ",
-        "法改正"
+        "野沢温泉",
+        "インバウンド",
+        "観光"
       ],
       "summary_points": [
-        "日本政府は、匿名・流動型犯罪グループ（トクユウ）が使用する通信端末を捜査機関が遠隔で解析することを可能にする法律を制定しました。",
-        "巧妙化する組織犯罪や闇バイト関連の犯罪に対抗するため、デジタル捜査の権限を強化する狙いがあります。",
-        "プライバシー保護と犯罪捜査のバランスをどう取るかについても、今後の運用が注目されています。"
+        "ナショナルジオグラフィックが、長野県・野沢温泉の豊かな自然と文化を特集しました。",
+        "世界最高峰のパウダースノーやオリンピックの歴史を持つゲレンデだけでなく、伝統的な温泉街や地酒バーの魅力も紹介されています。",
+        "単なるスキーリゾートにとどまらない、日本のローカルな文化体験として高く評価されています。"
       ],
-      "global_perspective": "海外のテック・治安関連メディアは、組織的な匿名犯罪への法的な対抗手段として、日本がサイバー捜査の枠組みを急速に近代化させている事例として報じています。",
+      "global_perspective": "欧米の高級トラベラー向けメディアの間で、日本の地方都市が持つ独自のライフスタイルや伝統文化への関心がますます高まっています。",
       "reading_time": "約1分"
     },
     {
       "id": 6,
-      "title_ja": "ハワイ、観光客減少を受けて日本との関係強化に意欲",
-      "original_title": "Hawaii seeks stronger Japan ties as visitor numbers decline",
-      "source": "Hawaii News Now",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBaelYwWG9sc2hyM1NpU05yNTNFUHRqclZWZEMyd2NzOFBWR0dETU5mZHB4SDVJaDFYMndYV2M0VVpsTWFWVTY4X3BEQzhiZmZPb2lwYzQ5Ujk4WU9oMThiRU5kZHpkcVZadWw0UWNaY0thTHdFNjE1ck44WDloRnNHcURwdXNHeDN5QkdXRDFOQVhIaDJkMnIya1Y3WXfSAbMBQVVfeXFMT0ZVNzVjSDdwNjBQWS1sejBIVk9VZExOa1BYUW9KMFZJRTdFODhmeTBtQ09tWjg5X2JuY3d4a0tDWVY2aUJlZ2NIaFYtbUs3NlR4NERKVjRTNjRiNHdZWDlucXJwcTZsaGQ1Mmp0U21SUFE0TlJfV0ppTTY0M0VlWjhzdFNNdzdXU1FBd2dIOC1tNnRDU2lFS0N2MklfdGNYaG1nUHgyRnR0SmJhS0hsNGZRcjA?oc=5",
-      "category": "観光・トレンド",
+      "title_ja": "ビルボードジャパン2026年年間チャート発表、米津玄師やBTSらが首位獲得",
+      "original_title": "Billboard Japan Announces 2026 Year-End Charts, Kenshi Yonezu, BTS, Mrs. GREEN APPLE and More Claim No. 1 - Billboard",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDNBT1ZOeFRCWmw0b05aM2I4bWNBamR0aElCT29IRWdBS0gycHM5WVBVRnVldW5hSmVUbUNKaEJMSEx6VzZZSEZ4ZWxQMjhQOGdTVFR4NHFfNENIRjhhQlJfOWdOYjROQnFvSmJzYXZhU0I4NC1mYnJkeVJtSHg2ZXVkbDB6UGtZNU1XeTZvOGhDVUFBc21KVEQzM1RCLVU4WWVhS3NtQXhrX2pDdVB5TEhCSkx3QQ?oc=5",
+      "category": "社会・文化",
       "tags": [
-        "ハワイ",
-        "観光",
-        "インバウンド"
+        "音楽",
+        "ビルボード",
+        "エンタメ"
       ],
       "summary_points": [
-        "日本人観光客の回復が予想を下回る中、ハワイの自治体や観光関係者が日本との結びつきを強めるための新たなアプローチを模索しています。",
-        "円安や旅行コストの上昇が、ハワイを訪れる日本人旅行者の足かせとなっている現状が背景にあります。",
-        "ハワイ経済にとって重要な日本市場を取り戻すため、現地では様々な誘客キャンペーンや関係修復の動きが進められています。"
+        "ビルボードジャパンが2026年の年間音楽チャートを発表しました。",
+        "米津玄師、BTS、Mrs. GREEN APPLEなど、国内外のそうそうたるアーティストが各部門で首位を獲得しています。",
+        "日本の音楽市場におけるストリーミング動向やグローバルな人気の傾向が浮き彫りになりました。"
       ],
-      "global_perspective": "海外の地域ニュースでは、円安がもたらす日本人旅行者の海外旅行離れと、それに依存してきた観光地側の経済的苦境を映し出す象徴的なトピックとして取り上げられています。",
+      "global_perspective": "米国の音楽業界紙が日本の年間チャートを詳報することで、J-POPとK-POPが融合するアジア音楽市場の存在感が世界的にアピールされています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 7,
+      "title_ja": "中国船のパトロールを受け、日本政府が警戒を継続",
+      "original_title": "Japan staying alert after China patrols, Tokyo says - Taipei Times",
+      "source": "Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81Nld6WkVncVlPalFBbjJfdG0xYVJCNEtwcFdMZnV1Zm9VUkNJcHFpS0NRSlI4d2FTcWRjT2JqS0htM2xpZnlWQkhmeWhIU2xoVHdHVEZPTFQtaWV0MlpveFJqUjU2VEpmSFl2N0xIM0xtODdGNkJBdA?oc=5",
+      "category": "国際・政治",
+      "tags": [
+        "安全保障",
+        "中国",
+        "外交"
+      ],
+      "summary_points": [
+        "周辺海域での中国船の活動を受け、日本政府が引き続き厳重な警戒態勢をとっていることが伝えられました。",
+        "東京の当局は周辺の動向を注視し、防衛・海上保安体制の維持に努めています。",
+        "アジア太平洋地域の地政学的緊張が続く中での日本側の対応が注目されています。"
+      ],
+      "global_perspective": "アジア圏のメディアを中心に、東シナ海や周辺海域における安全保障上のリスクと日本政府の外交・防衛スタンスが継続的に報じられています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 8,
+      "title_ja": "東京駅での外国人留学生転落死事件、中国籍の男を起訴",
+      "original_title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3pWQmNwOG9pYmFhYkZCQndOLVd4cVFGbTZXYUtkUDh6N1o1c25PV0l1aFRqU3VDSV9jbDVQbERhT29XYmhxQmQ3eEsza2l3aUcyNXVwVDF4NTJOczBGUjV6cUs1M0xPVW9xNWV3dnRTbmFuN3pKY19RVXBwS2E3MjBpTm5sU0w5aDZWaVJPQ1hOM0dobGpYcw?oc=5",
+      "category": "社会・文化",
+      "tags": [
+        "事件",
+        "東京駅",
+        "ニューヨーク・タイムズ"
+      ],
+      "summary_points": [
+        "東京の駅構内で女子学生が線路に突き落とされて死亡した事件で、中国籍の男が起訴されたとニューヨーク・タイムズが報じました。",
+        "日本国内で大きな衝撃を与えた治安・安全に関する痛ましい事件として取り上げられています。",
+        "インバウンド増加や在留外国人が増える中での治安管理や安全対策についても言及されています。"
+      ],
+      "global_perspective": "米主要紙が日本の個別事件を大きく取り上げることで、日本の治安の神話や公共スペースでの安全対策に関する海外からの視点が反映されています。",
       "reading_time": "約1分"
     }
   ]
