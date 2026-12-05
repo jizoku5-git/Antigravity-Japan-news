@@ -1,166 +1,146 @@
 {
-  "updated_at": "2026-12-04 19:44 JST",
-  "date": "2026-12-04",
-  "total_articles": 8,
+  "updated_at": "2026-12-05 11:58 JST",
+  "date": "2026-12-05",
+  "total_articles": 7,
   "articles": [
     {
       "id": 1,
-      "title_ja": "海外での同性婚を認める画期的判決、日本の司法に変化の兆し",
-      "original_title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage - Reuters",
+      "title_ja": "米アウトドア大手「L.L.Bean」が日本支社を閉鎖、国内15店舗を順次閉店へ",
+      "original_title": "L.L.Bean to shut down its Japan branch, closing 15 locations after 30-plus years in market",
+      "source": "WMTW",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXVkR01KVWJNOGoxTlE2aWcwRnYxNW9CUHJLSVdWZjZhTFNocjVqSUdHNW5QRy10Z1RQenozSzVRSnFvNDZITU1BUUZ3emkyRkVGU1J4ZU5fNXhJeElya0FyTE5vWXU5aTFVZWJpNTBmTFhmdWJYTUtJZzhYSFRwVjAxR3pQYk5p?oc=5",
+      "category": "経済・ビジネス",
+      "tags": [
+        "L.L.Bean",
+        "リテール",
+        "日本撤退"
+      ],
+      "summary_points": [
+        "米アウトドア用品大手のL.L.Beanが、日本国内の全15店舗を閉鎖し日本支社を解散することを決定しました。",
+        "1990年代初頭の進出から30年以上にわたり築いてきた日本での直接的な直営展開に幕を下ろすことになります。",
+        "今後の国内向け販売体制やブランドライセンスの扱いについては、新たなパートナーシップへの移行などが注目されます。"
+      ],
+      "global_perspective": "長年親しまれてきた老舗米ブランドの日本市場撤退として地元メディア等で報じられており、アパレル市場の競争激化や消費者動向の変化が海外企業の日本戦略見直しを促していると受け止められています。",
+      "reading_time": "約1分"
+    },
+    {
+      "id": 2,
+      "title_ja": "日本の裁判所が海外での「同性婚」を事実上有効と認める画期的判断",
+      "original_title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
       "category": "社会・文化",
       "tags": [
         "同性婚",
-        "人権",
-        "司法判断"
+        "司法判断",
+        "人権"
       ],
       "summary_points": [
-        "日本の裁判所が、海外で成立した同性婚を法的に認める初の判断を下した。",
-        "原告は海外で結婚した日本人と外国人のカップルで、在留資格などの権利に関わる訴えが認められた形だ。",
-        "性的マイノリティの権利保護に向けた大きな一歩として、国内外で「画期的」と評価されている。"
+        "海外で法的に成立した同性婚について、日本の裁判所がその効力を認める異例の判断を下しました。",
+        "G7の中で唯一同性婚を法制化していない日本において、法的なパートナーシップの権利保障に向けた大きな前進と捉えられています。",
+        "今回の判決は、国内での同性婚法制化をめぐる議論や係争中の関連訴訟に強い影響を与える可能性があります。"
       ],
-      "global_perspective": "G7諸国で唯一同性婚を認めていない日本において、司法が国際的な人権基準に歩み寄り始めた点を海外メディアは注視しています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 2,
-      "title_ja": "世界最大の年金基金GPIF、海外拠点開設を検討 — 300兆円の運用強化へ",
-      "original_title": "Japan’s $2 Trillion GPIF Debates Plan to Open Foreign Offices - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDd0V2pqWXdma2lWUzhvR3dGRk8zYkdpbW5NZmN6WEJfM054YlNFUFdBb19SM0RlTGFRcTJMT0Z3c1ZlVFBzbW1vZ1pURmNaOEV6QXdsdm5TWlpHNjhpbEpNbUxQSFZvM2ZiLTdiYzBmd0RGdzdYdXdXQ2xHSHNBNmFjcExxZlpLWW42T2NvLTRIQlFMTjEzYm5LX0V6anNiM1lsZndtekFZYnZCb3B0Ug?oc=5",
-      "category": "経済・ビジネス",
-      "tags": [
-        "GPIF",
-        "年金運用",
-        "投資戦略"
-      ],
-      "summary_points": [
-        "約2兆ドル（約300兆円）を運用するGPIFが、ロンドンやニューヨークへの拠点設置を議論している。",
-        "海外の投資情報を直接収集し、不動産やインフラなどのオルタナティブ資産への投資拡大を狙う。",
-        "運用体制の高度化により、少子高齢化社会における年金給付の長期的な安定化を目指す。"
-      ],
-      "global_perspective": "巨大な資本力を持つGPIFの動向は世界の金融市場に直結するため、その運用戦略のグローバル化が投資家から強い関心を集めています。",
+      "global_perspective": "G7唯一の未承認国である日本の法制度が変革に向かう「画期的なマイルストーン」として、海外主要メディアが一斉に速報で好意的に報じています。",
       "reading_time": "約1分"
     },
     {
       "id": 3,
-      "title_ja": "防衛予算、5年間で70兆円規模へ増額調整 — 安保環境の激変に対応",
-      "original_title": "Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0Vwa0tyakNKWERvN1NSYUcxZGQ3R0tQY3JTWUFzT05sNXlvOTg0SEZfRkxSekdyRjJIWXBJRjBuVHd5QzhkQThGNllUbzRqQVVFeXFpVUpKeXNRQ3pXOWF6YnVTZnRoR1FYcXRNaE1YdHNtSjFDVnd5Q1c5TGJXaUprdnFKNlFoOUlxMXloMlgxSUdSa01MX0FtaWN2MnNkaXRrdXhqdmNwdGZkMktZd3ZrTVpVdjEtdW12bDNKS2JlSTg?oc=5",
+      "title_ja": "日米豪が海洋「情報戦」で連携強化、インド太平洋での抑止力向上へ",
+      "original_title": "U.S., Japan, and Australia Advance Maritime Information Warfare Cooperation",
+      "source": "Pacific Fleet (.mil)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdmd0ZFdKWEtLWGFGWDFRMTN2em9zRHRzNjRXWkZycXo3ejBuU0NMUEtGT2xHZ2lwWXZlWTA2eXJuLXlSaDFsRG85WDg0ME5BOVJqTUx4cU5rV1otd3pXQ0RITEx4QkJELTdyWUd4aUliWUlGdFdyOEprVFNDbFRTdzRySlRyZGhzcjE4cXZrRy1aRENZel9qR1ZUQmFBbVdlcVVBWTVKSm5jMm83c0puRk1wRldmNi1FZmloM2hpZWZQRmd0Q3c?oc=5",
       "category": "国際・政治",
       "tags": [
-        "防衛費",
         "安全保障",
-        "地政学リスク"
+        "日米豪連携",
+        "情報戦"
       ],
       "summary_points": [
-        "日本政府が今後5年間の防衛費を総額70兆円程度に引き上げる方向で最終調整に入った。",
-        "従来の計画（43兆円）から大幅な上積みとなり、防衛力の抜本的強化を急ぐ姿勢が鮮明になっている。",
-        "中国や北朝鮮の脅威を背景に、装備品の拡充や研究開発への投資を加速させる方針だ。"
+        "米海軍太平洋艦隊、海上自衛隊、豪州海軍が海洋情報戦（Information Warfare）における協力を一段と進展させました。",
+        "海洋状況把握（MDA）や電磁波・サイバー領域を含む先端作戦におけるデータ共有と戦術の統合が進められています。",
+        "中国の海洋進出や情報戦活動を念頭に、インド太平洋の安定維持に向けた3カ国の同盟・パートナーシップを誇示する狙いがあります。"
       ],
-      "global_perspective": "日本の「平和主義」からの防衛政策の転換は、東アジアの軍事バランスを左右する重大な動きとして国際社会が注視しています。",
+      "global_perspective": "従来の物理的な防衛協力にとどまらず、サイバーや情報領域における多国間連携が急速に深まっている実態として、米軍公式が戦略的意義を強調しています。",
       "reading_time": "約1分"
     },
     {
       "id": 4,
-      "title_ja": "「日本のマイクロストラテジー」メタプラネット、ビットコイン戦略を修正か",
-      "original_title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target - CoinDesk",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDVLeHpyQUt1cThKT05fQVZaNmFYbWdfZzRSWXIxTk9JWUVrbzBKWEtXX1VkdkZWTUlFUGZqR1JnMDF3NGRZN091bkxCYnJKWEZLMVpjQWZ5WktGQXpOT1BSSWxBUlBoLXBmLW1zdG9xMFpCX3I1c3ZFcktDTHdmRU1heWJGTzY4YXFlRW9sOTdNRUtRQmRBRG1rSl9FRDRVdUhXdmE4N1BUdUdWYUR1OEo5TllwaVRGZk1ycW02Yw?oc=5",
-      "category": "経済・ビジネス",
+      "title_ja": "東京の駅ホーム突き落とし死亡事件、悪化する日中感情に新たな影",
+      "original_title": "Fatal Tokyo platform attack further strains Japan-China relations",
+      "source": "VOA - Voice of America English News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDhvRUswbzFwRkVRYndLWW9fOUFlcGFsSEhqSnB0akJxWFdoMXhLS1hmalNHWkZEajFqTkFBVG91VFlpaXhVbExfRllWQTVXMm5vaHZBaUQ5aElkSmZZSTQ5Y0V4TE5kYzhkWWxKZWtUVjl1ZHdOZXMyNGdHMVBaT0VfRUR6NHZ3WWt5UDBfa3pHa3hQVGtiaWFNWVhpTnlNWXZJQlllaEpVNy1Odk4ycHQxd9IBtgFBVV95cUxNaDBDTmhoQVRNcERfS1FPSTZmZnNuX0RxbjhrNG1GQmhLanp3a0tuTGlBMjNvQ3FEYk9KNExneHk5ZjNXdXBXV3hyUEhIUFJwMHNKNmc2U3N3VkNPVGNHNXJ3a1RlZlFCa0JyNjlrSXI2eThvTE1SaG9qYXg4NWRYS0V1V1BOenRDV3hOV3h1c2phYUhOclpNUm9QdDRhR0hvbzh3ZlY3ei02YVVzTUktREI3MVk0dw?oc=5",
+      "category": "国際・政治",
       "tags": [
-        "ビットコイン",
-        "メタプラネット",
-        "暗号資産"
+        "日中関係",
+        "治安",
+        "世論動向"
       ],
       "summary_points": [
-        "ビットコインを積極的に購入してきたメタプラネットが、4億ドル相当の売却を検討しているとの報道。",
-        "当初掲げていた10万BTCの保有目標を断念する可能性が浮上し、市場に波紋を広げている。",
-        "仮想通貨市場のボラティリティ（価格変動）や財務戦略の再構築が背景にあると見られる。"
+        "都内の駅ホームで発生した突き落とし死亡事件を受け、日中両国のメディアやSNS上で波紋が広がっています。",
+        "事件の背景や容疑者の情報が拡散される中で、両国間の国民感情やナショナリズムを刺激する懸念が生じています。",
+        "中国国内での日本人標的事件に続く痛ましい事態として、外交関係改善の機運を冷え込ませかねない要因となっています。"
       ],
-      "global_perspective": "日本企業による大胆なビットコイン投資モデルの成否として、世界の暗号資産コミュニティからその一挙手一投足が注目されています。",
+      "global_perspective": "単なる凶悪犯罪としてだけでなく、緊迫が続く日中関係の「地政学的リスク」および両国の相互不信を増幅させる火種として国際社会から注視されています。",
       "reading_time": "約1分"
     },
     {
       "id": 5,
-      "title_ja": "国連、日本主導の「核兵器廃絶決議案」を採択 — 被爆国としての役割強調",
-      "original_title": "U.N. Adopts Japan-Led Nuke Abolition Resolution - Nippon.com",
-      "source": "Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseXBWeFlkdlZXbmp4U1hvZE5xUjk0TGpQU3lBREZkNjFwbFV6amQxSTYtQ0k3cURuQlFpWmlaaTdSYXhfZDRLZ0N6ODk4Q3FTX3NVQw?oc=5",
+      "title_ja": "在日米軍、海兵隊員の事件受け基地外での夜間行動規制を厳格化",
+      "original_title": "U.S. military sets new off-base rules in Japan after Marine accused of killing woman",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FiV3RlZExvUlhzRHJfaXNKdHRjdXYwQlMwMmRMR09BQ3lFWFVxWUdWRW9CeHJUbENGWFN0MWh1QV8xenlhdFBHc0xyOG1WU0NueVVqcTBKbkpUaDQtR2d4S1BSbHZHY2J4UExqdDlvVFZHNnU5SFA2VU4ydTJPSF9DVUg1bUh3c3RMdGRkZW5Ydw?oc=5",
       "category": "国際・政治",
       "tags": [
-        "国連",
-        "核軍縮",
-        "日本外交"
+        "在日米軍",
+        "日米地位協定",
+        "規律強化"
       ],
       "summary_points": [
-        "日本が提出した核兵器廃絶に向けた決議案が、国連総会で圧倒的多数の賛成により採択された。",
-        "核保有国と非保有国の橋渡し役として、現実的かつ実践的な取り組みを求める内容となっている。",
-        "国際的な緊張が高まる中、唯一の戦争被爆国として核軍縮の機運を維持する狙いがある。"
+        "米海兵隊員による女性殺害疑惑を受け、在日米軍は軍関係者の基地外における行動規範を厳罰化・更新しました。",
+        "夜間の外出制限や飲酒規制の再徹底など、地元住民との摩擦防止に向けた再発防止策が打ち出されています。",
+        "地域社会からの強い反発と抗議を受ける中、日米同盟運用の信頼性維持に向けた迅速な綱紀粛正が迫られています。"
       ],
-      "global_perspective": "核の脅威が再燃する世界情勢において、日本の外交的リーダーシップと道徳的権威が国際社会で再確認されたと捉えられています。",
+      "global_perspective": "米軍関係者による不祥事が地元感情を刺激し、基地問題や日米地位協定を巡る摩擦に再燃するパターンに対し、米大手メディアが危機感をもって報道しています。",
       "reading_time": "約1分"
     },
     {
       "id": 6,
-      "title_ja": "中国が日本を「挑発行為」と非難、尖閣周辺の緊張続く",
-      "original_title": "China Accuses Japan of Provocations in Disputed Waters - The Common Sense",
-      "source": "The Common Sense",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkZpTHFIbnNhLWZ5Zkhfd0c2UmZWNkRiWi16U3M1c1NRMnFXSEU1Qk1KWktTZFltUzR1SDRIY19tOURFQlZBOFZxWFhxMGpTN0F1N0ZEdDdULUtfYTM5b1VOejdRenBXZ3lYQVRyWWRWdW9KQ2JpYmVEZnB5V1M0TTVkNm9QZzBzaTdRU1RKcndhUQ?oc=5",
-      "category": "国際・政治",
+      "title_ja": "「米国版・失われた数十年」はあり得るか？ 日本の長期デフレを教訓に米経済を検証",
+      "original_title": "Is a Japan-Style Downturn Possible in the U.S.?",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVnVJbEFpbFFtV1JZdEY0QWc3Mmh0SE8tVzVwRkg2OWNXd2wwZ0RDeE9Vd3hDZFFwdFR4cFl5QUxVV1JGMHd3SERLNEtWa0J2LW1UZTFnMlF1UDhUWW56dUdNNFJIampMby01RWtQa1NrUGljS3pEbHNIUmF6VG9vQjZ3UXVraTNkVXl6dzAxSXg?oc=5",
+      "category": "経済・ビジネス",
       "tags": [
-        "日中関係",
-        "領土問題",
-        "安全保障"
+        "長期停滞",
+        "米国経済",
+        "マクロ経済"
       ],
       "summary_points": [
-        "中国当局が、係争海域において日本側が挑発的な行動をとっていると主張し、公式に抗議を行った。",
-        "尖閣諸島周辺での船舶の活動を巡り、双方の主張が真っ向から対立し、緊張状態が続いている。",
-        "日中関係の冷え込みが続く中、偶発的な衝突を回避するための対話の重要性が改めて浮き彫りになった。"
+        "バブル崩壊後に日本が経験した長期経済低迷（失われた数十年）が、将来の米国でも起こり得るのかを投資視点で分析しています。",
+        "高水準の公的債務や人口動態の変化など、かつての日本と現在の米国が抱える構造的リスクの類似点を指摘しています。",
+        "一方で米国の労働生産性の高さや技術革新力、移民流入が日本型デフレ突入を防ぐ防波堤になると論評しています。"
       ],
-      "global_perspective": "東アジアの安全保障における最大の火種の一つとして、日中の言葉の応酬が地域安定へのリスクとして国際的に報じられています。",
+      "global_perspective": "米国の投資家や市場関係者にとって、日本の過去30年のデフレ・低成長サイクルは「景気後退が長期化した場合の最悪シナリオ」として常に主要な比較対象となっています。",
       "reading_time": "約1分"
     },
     {
       "id": 7,
-      "title_ja": "在日米軍、新たな「外出制限規定」を施行 — 規律維持と地域共生を強化",
-      "original_title": "New Liberty Order for US Military Personnel Takes Effect - U.S. Forces Japan (.mil)",
-      "source": "U.S. Forces Japan (.mil)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdS1DeThvaXl1OXlSbld0R2RiUGFtc1ZkZHVpcVVqakFDbnZ2Z2RaX1YwandpejlUX3ZUR19sSHVhRjkzNDVrcTNWRGlVRVFCek9MSUZ5d2VYdDRRZGJXT1lhRy13NDZVbTAyR2dDZTc0WXVqMEN0YU1fZ2ZwTTNRWUpObVNzcmoyM1ZlNG1SZURBandheVJMazJuSTQ1ZlFfM2RIV2huQWptUDkwQzNB?oc=5",
-      "category": "国際・政治",
-      "tags": [
-        "在日米軍",
-        "日米同盟",
-        "軍規"
-      ],
-      "summary_points": [
-        "在日米軍司令部が、全軍人を対象とした新しいリバティー・オーダー（外出規定）を導入した。",
-        "深夜の行動制限や飲酒に関するルールを明確化し、地元住民とのトラブル防止を徹底する狙いがある。",
-        "軍の即応体制の維持と、地域社会との信頼関係構築の両立を目指す方針だ。"
-      ],
-      "global_perspective": "在日米軍の不祥事が日米同盟の政治的リスクになり得るため、軍による自浄作用の強化が同盟の安定に不可欠と見られています。",
-      "reading_time": "約1分"
-    },
-    {
-      "id": 8,
-      "title_ja": "体操界のレジェンド、塚原光男氏が78歳で死去 — 「月面宙返り」の生みの親",
-      "original_title": "Japan's five-time Olympic gymnastics champion Tsukahara Mitsuo dies at 78 - Olympic Channel",
-      "source": "Olympic Channel",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTZianM5QlBhNU1IRlhpd3BsOXhYdUlzTHJ3TnMwSmZzTTl2ZUZzU1J0Si1uM2dFODYteElQc2VxdXU3N01nMGpDUTdIdWwybVRHYXphdkpiS08zZDl3R3c0cDBCSnVFSHNFYXd6V2NzM2lSYVV2UlFrU1VRNlJHMA?oc=5",
+      "title_ja": "J-POP×ラテン音楽の融合、海外気鋭プロデューサーが挑むグローバル展開",
+      "original_title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmpZQlJqSlc1YnFBMk83SUtybVJGRzdHZHVYXzJVQkh3bjE3U0hxX2FmZzIzNnJ5SkVrMEdnWU55TWcxdUlCUkg1MVlQMzJHd0JQWnV1OGZ6S0R3WDFpd1V6YmNFRnpJeHlQLXdJV3hvMGpJTVowNDRBc1ZBZDVfTHhDRzdPMWRvZnV5cU40cnkxeFNFRDJQME9OZmFkcGtCNWE4YnVIOVdZX2hpN0hiV1U5ZnQ?oc=5",
       "category": "社会・文化",
       "tags": [
-        "オリンピック",
-        "体操",
-        "訃報"
+        "J-POP",
+        "音楽ビジネス",
+        "グローバル進出"
       ],
       "summary_points": [
-        "オリンピックで5個の金メダルを獲得した体操界の巨星、塚原光男氏が78歳で逝去した。",
-        "鉄棒の「ツカハラ（ムーンサルト）」など、現代体操の基礎となる革新的な技を考案した功績で知られる。",
-        "引退後も指導者として日本の体操黄金時代を支え、世界中の選手に多大な影響を与え続けた。"
+        "音楽プロデューサーのAlenoise氏が、J-POPのメロディと世界を席巻するラテン音楽のビートを融合させる試みを語りました。",
+        "アニメソングの世界的普及などを契機に、J-POPが独自のカルチャーから世界のダンスミュージック市場へクロスオーバーする機会が拡大しています。",
+        "言語の壁を越えたコラボレーションにより、日本の音楽コンテンツの新たな海外輸出モデルとして期待されています。"
       ],
-      "global_perspective": "スポーツ史に残る革新者としての功績を称え、日本の体操が世界最強であり続ける礎を築いた人物として、世界中のスポーツメディアが追悼しています。",
+      "global_perspective": "海外音楽市場においてJ-POPが内需型ガラパゴスを脱し、南米や欧米のメインストリームと自然に融合し始めているクリエイティブな潮流として注目されています。",
       "reading_time": "約1分"
     }
   ]
